@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harki Phone - Majidi Land</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Nosifer&family=Lateef&display=swap');
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #000;
+            overflow: hidden;
+            font-family: 'Lateef', serif;
+        }
+
+        /* X(X'Z/X1X'[Y
+X/[ 3D Z[X4  X2[
+Z[ */
+        .bg-animate {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle at center, #1a1a1a 0%, #000 100%);
+            z-index: -1;
+        }
+
+        .container {
+            z-index: 10;
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.85);
+            padding: 40px 20px;
+            border-radius: 30px;
+            border: 2px solid #d4af37;
+            box-shadow: 0 0 30px rgba(212, 175, 55, 0.3);
+            backdrop-filter: blur(15px);
+        }
+
+        /* X([X4[ Y
+[XY'  Y[ Y1Z)[ YX'X,X/[ YX'Y
+X/ */
+        .header-title {
+            margin-bottom: 30px;
+        }
+
+        .harki-text {
+            color: #fff;
+            font-size: 24px;
+            font-weight: bold;
+            display: block;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+        }
+
+        .majidi-text {
+            font-family: 'Nosifer', cursive;
+            color: #d4af37;
+            font-size: 20px;
+            display: block;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.8);
+        }
+
+        /* X/[[ X,Z5X'[Z)[ (Marquee) */
+        .welcome-scroll {
+            background: rgba(212, 175, 55, 0.1);
+            color: #d4af37;
+            padding: 10px 0;
+            margin: 20px 0;
+            border-top: 1px solid #d4af37;
+            border-bottom: 1px solid #d4af37;
+            overflow: hidden;
+            white-space: nowrap;
+            font-size: 22px;
+        }
+
+        .welcome-scroll span {
+            display: inline-block;
+            animation: scroll-text 10s linear infinite;
+        }
+
+        @keyframes scroll-text {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+
+        /* X3X*X'[Y[ Y[Y
+Z)[Z)X'Y
+ */
+        .links-box {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .btn {
+            background: linear-gradient(90deg, #000, #1a1a1a);
+            border: 1px solid #d4af37;
+            border-radius: 15px;
+            padding: 15px;
+            color: #d4af37;
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: bold;
+            transition: 0.4s;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn:hover {
+            background: #d4af37;
+            color: #000;
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.5);
+        }
+
+        .dino-icon { font-size: 24px; }
+
+    </style>
+</head>
+<body>
+
+    <div class="bg-animate"></div>
+
+    <div class="container">
+        <div class="header-title">
+            <span class="harki-text">HARKI PHONE</span>
+            <span class="majidi-text">Majidip
+Land</span>
+        </div>
+
+        <div class="welcome-scroll">
+            <span>X([X.[
+X1X([
+Y
+ X([
+ X4X'X1[ [X'X1[ YX'X,X/[ YX'Y
+X/ p
+p        </div>
+
+        <div class="links-box">
+            <a href="https://www.tiktok.com/@majideland" class="btn">
+                <span class="dino-icon">p
+</span> TIKTOK
+            </a>
+            <a href="https://www.instagram.com/majidiiland" class="btn">
+                <span class=
